@@ -1,0 +1,6 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+BASH_ENV=/etc/profile
+
+* * * * * php /var/www/artisan schedule:run >> /var/log/cron.log 2>&1
+# An empty line is required at the end of this file for a valid cron file.
